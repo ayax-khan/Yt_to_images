@@ -16,6 +16,7 @@ Thumbs.db
 
 # Build/output
 build/
+build_fast/
 dist/
 *.spec
 outputs/
